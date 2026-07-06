@@ -1,0 +1,15 @@
+{
+  "name": "Token Board by Helpset",
+  "short_name": "Token Board",
+  "description": "A visual reward chart for children — pick what you're working for, earn tokens, celebrate when the board is full. Works fully offline. Free, no ads, no account.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f3ec",
+  "theme_color": "#266e6e",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
